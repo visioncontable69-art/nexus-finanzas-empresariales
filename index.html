@@ -1,3 +1,45 @@
+.mv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 920px) {
+      .mv-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+<section id="mision-vision">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Rumbo Institucional</span>
+          <h2>Misión y Visión</h2>
+          <p>El propósito que guía nuestro trabajo diario y la proyección a largo plazo de Nexus Finanzas Empresariales.</p>
+        </div>
+
+        <div class="mv-grid">
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">M</div>
+              <h3>Misión</h3>
+              <p>
+                Acompañar a emprendedores, estudiantes y empresas en el ordenamiento de sus finanzas, el fortalecimiento de su liquidez y la toma de decisiones estratégicas a través de consultoría práctica, formación aplicada en <strong>Nexus Academy</strong> y seguimiento digital con <strong>OPUV</strong>.
+              </p>
+            </div>
+          </article>
+
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">V</div>
+              <h3>Visión</h3>
+              <p>
+                Consolidarnos desde Cali como un referente confiable en educación y gestión financiera empresarial, conectando conocimiento riguroso, tecnología práctica y disciplina contable para construir organizaciones sostenibles en el tiempo.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 <!DOCTYPE html>
 <html lang="es">
 <head>
