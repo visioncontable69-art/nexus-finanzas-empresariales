@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Finanzas Empresariales | Conectamos conocimiento, construimos futuro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950: #070C13;
+      --navy-900: #0A111A;
+      --navy-800: #0F1A26;
+      --navy-700: #162638;
+      --gold-100: #F8E8B4;
+      --gold-300: #E6C76E;
+      --gold-500: #D4AF37;
+      --gold-700: #9E7C20;
+      --parchment-100: #FAF6EE;
+      --parchment-200: #F4EBD9;
+      --parchment-300: #E5D5B5;
+      --ink-dark: #111923;
+      --ink-muted: #475569;
+      --text-light: #F3EFE6;
+      --text-muted: #B8C2CE;
+      --border-gold: rgba(212, 175, 55, 0.34);
+      --shadow-card: 0 20px 45px rgba(4, 9, 15, 0.38);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--navy-900);
+      color: var(--text-light);
+      line-height: 1.65;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 12%, rgba(212, 175, 55, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 20%, rgba(212, 175, 55, 0.06), transparent 40%),
+        linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 45%, #0C141F 100%);
+    }
+
+    .font-display {
+      font-family: 'Cinzel', Georgia, serif;
+      letter-spacing: 0.04em;
+    }
+
+    .font-slogan {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 12, 19, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-light);
+    }
+
+    .brand-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--gold-500);
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.25);
+      flex-shrink: 0;
+      background: var(--navy-800);
+    }
+
+    .brand-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-text { display: flex; flex-direction: column; }
+
+    .brand-name {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--gold-300);
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover { color: var(--gold-300); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-300), var(--gold-500) 55%, var(--gold-700));
+      color: var(--navy-950);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.24);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.36);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--gold-100);
+      border: 1px solid var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.12);
+      border-color: var(--gold-300);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .hero { padding: 64px 0 56px; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      color: var(--gold-300);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+      line-height: 1.15;
+      color: var(--parchment-100);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--gold-100), var(--gold-300), var(--gold-500));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-slogan {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.45rem;
+      color: var(--gold-300);
+      margin-bottom: 16px;
+      border-left: 3px solid var(--gold-500);
+      padding-left: 14px;
+    }
+
+    .hero p.lead {
+      color: var(--text-muted);
+      font-size: 1.04rem;
+      margin-bottom: 26px;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: var(--gold-300);
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .emblem-frame {
+      background: linear-gradient(160deg, rgba(22, 38, 56, 0.9), rgba(10, 17, 26, 0.96));
+      border: 1px solid var(--gold-500);
+      border-radius: 22px;
+      padding: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(230, 199, 110, 0.25);
+      position: relative;
+    }
+
+    .emblem-frame img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      display: block;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+    }
+
+    .emblem-caption {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--gold-100);
+    }
+
+    section { padding: 72px 0; }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 46px;
+    }
+
+    .section-header .tag {
+      color: var(--gold-300);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      color: var(--parchment-100);
+      margin-bottom: 12px;
+    }
+
+    .section-header p { color: var(--text-muted); }
+
+    .pillars-grid,
+    .mv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .mv-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .parchment-card {
+      background: linear-gradient(180deg, var(--parchment-100) 0%, var(--parchment-200) 100%);
+      color: var(--ink-dark);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 2px solid var(--gold-500);
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .parchment-card:hover { transform: translateY(-6px); }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--navy-900);
+      color: var(--gold-300);
+      display: grid;
+      place-items: center;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      border: 1px solid var(--gold-500);
+      margin-bottom: 16px;
+    }
+
+    .parchment-card h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: var(--navy-900);
+      margin-bottom: 10px;
+    }
+
+    .parchment-card p {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .card-list {
+      list-style: none;
+      margin-bottom: 20px;
+      border-top: 1px solid rgba(17, 25, 35, 0.12);
+      padding-top: 14px;
+    }
+
+    .card-list li {
+      font-size: 0.88rem;
+      color: var(--ink-dark);
+      padding: 4px 0;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .card-list li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      color: var(--gold-700);
+      font-size: 0.72rem;
+      top: 6px;
+    }
+
+    .sim-wrapper {
+      background: linear-gradient(145deg, var(--navy-800), var(--navy-950));
+      border: 1px solid var(--gold-500);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .control-group { margin-bottom: 22px; }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+      color: var(--parchment-100);
+    }
+
+    .control-value {
+      color: var(--gold-300);
+      font-weight: 700;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--gold-500);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .sim-output {
+      background: var(--parchment-100);
+      color: var(--ink-dark);
+      border-radius: 18px;
+      padding: 24px;
+      border: 2px solid var(--gold-500);
+    }
+
+    .ring-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .ring-chart {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: conic-gradient(var(--gold-500) 0% 35%, var(--navy-900) 35% 100%);
+    }
+
+    .ring-inner {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--parchment-100);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--navy-900);
+    }
+
+    .metrics-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .mini-box {
+      background: var(--parchment-200);
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--parchment-300);
+    }
+
+    .mini-box span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .mini-box strong {
+      font-size: 0.98rem;
+      color: var(--navy-900);
+    }
+
+    .sim-note {
+      font-size: 0.86rem;
+      color: var(--ink-dark);
+      background: rgba(212, 175, 55, 0.16);
+      padding: 12px;
+      border-radius: 10px;
+      border-left: 3px solid var(--gold-700);
+    }
+
+    .symbol-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .symbol-item {
+      background: rgba(15, 26, 38, 0.82);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .symbol-item h4 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-300);
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .symbol-item p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+    }
+
+    .contact-card {
+      background: rgba(15, 26, 38, 0.88);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .contact-card h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-300);
+      margin-bottom: 14px;
+    }
+
+    .info-line {
+      margin-bottom: 14px;
+      font-size: 0.94rem;
+      color: var(--text-light);
+    }
+
+    .info-line span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--gold-300);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .field { margin-bottom: 14px; }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--gold-100);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: var(--navy-950);
+      color: var(--text-light);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--gold-300);
+      min-height: 20px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-gold);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      background: var(--navy-950);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .pillars-grid,
+      .mv-grid,
+      .sim-wrapper,
+      .symbol-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: var(--navy-950);
+        flex-direction: column;
+        padding: 20px 24px;
+        border-bottom: 1px solid var(--border-gold);
+      }
+
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: inline-block; }
+    }
+
+    @media (max-width: 560px) {
+      .hero-stats,
+      .form-row,
+      .metrics-mini {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand-link">
+        <div class="brand-badge">
+          <img src="imagen de whasapp.jpeg" alt="Escudo oficial Nexus Finanzas Empresariales" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">NEXUS</span>
+          <span class="brand-sub">Finanzas Empresariales</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#ecosistema">Ecosistema</a></li>
+        <li><a href="#mision-vision">Misión y Visión</a></li>
+        <li><a href="#opuv">Simulador OPUV</a></li>
+        <li><a href="#identidad">Identidad</a></li>
+        <li><a href="#contacto">Cali / Contacto</a></li>
+        <li><a href="#contacto" class="btn btn-gold">Solicitar asesoría</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">C.C. Chipichape · Cali, Colombia</div>
+          <h1>Finanzas inteligentes y <span>crecimiento sostenible</span></h1>
+          <p class="hero-slogan">“Conectamos conocimiento, construimos futuro”</p>
+          <p class="lead">
+            Integramos práctica empresarial, formación aplicada en <strong>Nexus Academy</strong> y gestión digital con la plataforma <strong>OPUV</strong> para que emprendedores y empresas tomen decisiones financieras con claridad.
+          </p>
+          <div class="hero-actions">
+            <a href="#mision-vision" class="btn btn-gold">Misión y Visión</a>
+            <a href="#opuv" class="btn btn-outline">Probar Simulador OPUV</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>3 Pilares</strong>
+              <span>Práctica, Academy y OPUV</span>
+            </div>
+            <div class="stat-box">
+              <strong>100% Enfoque</strong>
+              <span>Liquidez y orden contable</span>
+            </div>
+            <div class="stat-box">
+              <strong>Sede Cali</strong>
+              <span>C.C. Chipichape</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="emblem-frame">
+            <img src="imagen de whasapp.jpeg" alt="Emblema oficial Nexus Finanzas Empresariales - Conectamos conocimiento, construimos futuro" />
+            <div class="emblem-caption">
+              <span>Emblema Institucional Nexus</span>
+              <strong>Cali · CO</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosistema">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Ecosistema Integral</span>
+          <h2>Tres ejes para fortalecer tu estructura financiera</h2>
+          <p>Combinamos criterio práctico, educación financiera aplicable y seguimiento digital de indicadores.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">I</div>
+              <h3>Práctica y Consultoría</h3>
+              <p>Acompañamiento cercano para ordenar flujos de caja, costos operativos y presupuestos reales.</p>
+              <ul class="card-list">
+                <li>Diagnóstico de ingresos y egresos</li>
+                <li>Estructura de costos y márgenes</li>
+                <li>Acompañamiento a negocios en crecimiento</li>
+              </ul>
+            </div>
+            <a href="#contacto" class="btn btn-gold">Agendar orientación</a>
+          </article>
+
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">II</div>
+              <h3>Nexus Academy</h3>
+              <p>Formación práctica para dominar lectura de números, control de gastos y planeación financiera sin tecnicismos innecesarios.</p>
+              <ul class="card-list">
+                <li>Talleres y rutas de aprendizaje aplicado</li>
+                <li>Casos reales de presupuesto y ahorro</li>
+                <li>Base sólida para emprender y administrar</li>
+              </ul>
+            </div>
+            <a href="#contacto" class="btn btn-gold">Conocer programas</a>
+          </article>
+
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">III</div>
+              <h3>Plataforma OPUV</h3>
+              <p>Herramienta digital orientada a visualizar liquidez, reservas y sostenibilidad financiera mes a mes.</p>
+              <ul class="card-list">
+                <li>Proyección de margen operativo</li>
+                <li>Control de fondo de reserva</li>
+                <li>Indicadores claros para decidir a tiempo</li>
+              </ul>
+            </div>
+            <a href="#opuv" class="btn btn-gold">Ir al simulador</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mision-vision">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Rumbo Institucional</span>
+          <h2>Misión y Visión</h2>
+          <p>El propósito que guía nuestro trabajo diario y la proyección que impulsa a Nexus Finanzas Empresariales.</p>
+        </div>
+
+        <div class="mv-grid">
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">M</div>
+              <h3>Misión</h3>
+              <p>
+                Impulsar el orden financiero, la liquidez y la toma de decisiones estratégicas de emprendedores, profesionales y empresas mediante consultoría práctica, formación aplicada en <strong>Nexus Academy</strong> y seguimiento digital a través de <strong>OPUV</strong>.
+              </p>
+              <ul class="card-list">
+                <li>Traducir los números en decisiones claras y oportunas</li>
+                <li>Fortalecer la cultura de ahorro, control y planeación</li>
+                <li>Acompañar procesos reales con cercanía y rigor</li>
+              </ul>
+            </div>
+            <a href="#contacto" class="btn btn-outline" style="color: var(--navy-900); border-color: var(--navy-900);">Conocer cómo trabajamos</a>
+          </article>
+
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">V</div>
+              <h3>Visión</h3>
+              <p>
+                Consolidarnos desde Cali como un referente confiable en educación y gestión financiera empresarial, integrando criterio contable, herramientas digitales prácticas y formación continua para construir organizaciones sostenibles en el tiempo.
+              </p>
+              <ul class="card-list">
+                <li>Expandir el alcance de Nexus Academy y la plataforma OPUV</li>
+                <li>Promover empresas resilientes con reservas saludables</li>
+                <li>Conectar conocimiento aplicable con crecimiento real</li>
+              </ul>
+            </div>
+            <a href="#opuv" class="btn btn-gold">Explorar la herramienta OPUV</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="opuv">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Vista Interactiva OPUV</span>
+          <h2>Simulador rápido de liquidez y reserva (COP)</h2>
+          <p>Ajusta los valores mensuales para simular el margen neto y la reserva sugerida en pesos colombianos.</p>
+        </div>
+
+        <div class="sim-wrapper">
+          <div>
+            <div class="control-group">
+              <div class="control-label">
+                <label for="ingresosRange">Ingresos mensuales estimados</label>
+                <span class="control-value" id="ingresosLabel">$ 8.000.000 COP</span>
+              </div>
+              <input type="range" id="ingresosRange" min="1000000" max="50000000" step="500000" value="8000000" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <label for="gastosRange">Costos y gastos mensuales</label>
+                <span class="control-value" id="gastosLabel">$ 5.200.000 COP</span>
+              </div>
+              <input type="range" id="gastosRange" min="500000" max="45000000" step="500000" value="5200000" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <label for="reservaRange">Meta de reserva sobre utilidad</label>
+                <span class="control-value" id="reservaLabel">35%</span>
+              </div>
+              <input type="range" id="reservaRange" min="5" max="70" step="5" value="35" />
+            </div>
+          </div>
+
+          <div class="sim-output">
+            <div class="ring-row">
+              <div class="ring-chart" id="ringChart">
+                <div class="ring-inner" id="margenPct">35.0%</div>
+              </div>
+              <div>
+                <small style="color: var(--ink-muted); display: block;">Resultado mensual estimado</small>
+                <strong id="utilidadNeto" style="font-size: 1.35rem; color: var(--navy-900);">$ 2.800.000 COP</strong>
+              </div>
+            </div>
+
+            <div class="metrics-mini">
+              <div class="mini-box">
+                <span>Reserva mensual OPUV</span>
+                <strong id="reservaMonto">$ 980.000 COP</strong>
+              </div>
+              <div class="mini-box">
+                <span>Disponible para reinversión</span>
+                <strong id="reinversionMonto">$ 1.820.000 COP</strong>
+              </div>
+            </div>
+
+            <div class="sim-note" id="simRecommendation">
+              Margen saludable: destina la reserva automática antes de asumir nuevos compromisos fijos.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="identidad">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Simbología del Emblema</span>
+          <h2>Lo que representa nuestro escudo</h2>
+          <p>Cada elemento gráfico de Nexus Finanzas Empresariales resume nuestra filosofía de trabajo.</p>
+        </div>
+
+        <div class="symbol-grid">
+          <div class="symbol-item">
+            <h4>Columnas y Laurel</h4>
+            <p>Solidez institucional, disciplina financiera y mérito construido con constancia.</p>
+          </div>
+          <div class="symbol-item">
+            <h4>Libro Abierto</h4>
+            <p>Educación financiera constante y transmisión clara del conocimiento en Nexus Academy.</p>
+          </div>
+          <div class="symbol-item">
+            <h4>Flecha Ascendente</h4>
+            <p>Crecimiento medible, rentabilidad sostenida y visión de expansión estratégica.</p>
+          </div>
+          <div class="symbol-item">
+            <h4>Globo y Horizonte</h4>
+            <p>Conexión de ideas y oportunidades con proyección a largo plazo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Contacto y Presencia</span>
+          <h2>Conecta con Nexus Finanzas Empresariales</h2>
+          <p>Escríbenos desde Cali o síguenos en nuestras redes oficiales para conocer novedades de Nexus Academy y OPUV.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Información del Proyecto</h3>
+            <div class="info-line">
+              <span>Ubicación de referencia</span>
+              C.C. Chipichape · Cali, Valle del Cauca, Colombia
+            </div>
+            <div class="info-line">
+              <span>Lema</span>
+              Conectamos conocimiento, construimos futuro
+            </div>
+            <div class="info-line">
+              <span>Canales digitales</span>
+              Instagram (@nexusfinanzasempresariales) y Facebook (Nexus Finanzas Empresariales)
+            </div>
+            <div class="social-row">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Instagram</a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Facebook</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Solicitar información o asesoría</h3>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="field">
+                  <label for="nombre">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+                </div>
+                <div class="field">
+                  <label for="correo">Correo electrónico</label>
+                  <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="interes">Área de interés</label>
+                <select id="interes" name="interes">
+                  <option value="Práctica y Consultoría">Práctica y Consultoría Empresarial</option>
+                  <option value="Nexus Academy">Nexus Academy (Formación)</option>
+                  <option value="Plataforma OPUV">Plataforma OPUV</option>
+                  <option value="Alianzas">Alianzas y colaboraciones</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos en qué te gustaría enfocarte..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold">Enviar solicitud</button>
+              <div class="form-status" id="formStatus" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Nexus Finanzas Empresariales</strong> · Finanzas inteligentes y crecimiento sostenible · Cali, Colombia</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    const ingresosRange = document.getElementById('ingresosRange');
+    const gastosRange = document.getElementById('gastosRange');
+    const reservaRange = document.getElementById('reservaRange');
+
+    const ingresosLabel = document.getElementById('ingresosLabel');
+    const gastosLabel = document.getElementById('gastosLabel');
+    const reservaLabel = document.getElementById('reservaLabel');
+
+    const utilidadNeto = document.getElementById('utilidadNeto');
+    const reservaMonto = document.getElementById('reservaMonto');
+    const reinversionMonto = document.getElementById('reinversionMonto');
+    const margenPct = document.getElementById('margenPct');
+    const ringChart = document.getElementById('ringChart');
+    const simRecommendation = document.getElementById('simRecommendation');
+
+    function formatCOP(value) {
+      return '$ ' + Math.round(value).toLocaleString('es-CO') + ' COP';
+    }
+
+    function updateSimulator() {
+      const ingresos = Number(ingresosRange.value);
+      const gastos = Number(gastosRange.value);
+      const reservaPct = Number(reservaRange.value);
+
+      ingresosLabel.textContent = formatCOP(ingresos);
+      gastosLabel.textContent = formatCOP(gastos);
+      reservaLabel.textContent = reservaPct + '%';
+
+      const neto = ingresos - gastos;
+      const margen = ingresos > 0 ? (neto / ingresos) * 100 : 0;
+
+      utilidadNeto.textContent = formatCOP(neto);
+      margenPct.textContent = margen.toFixed(1) + '%';
+
+      const clampedPct = Math.max(0, Math.min(100, margen));
+      ringChart.style.background = `conic-gradient(var(--gold-500) 0% ${clampedPct}%, rgba(17, 25, 35, 0.22) ${clampedPct}% 100%)`;
+
+      if (neto > 0) {
+        const reserva = neto * (reservaPct / 100);
+        const reinversion = neto - reserva;
+        reservaMonto.textContent = formatCOP(reserva);
+        reinversionMonto.textContent = formatCOP(reinversion);
+
+        if (margen >= 25) {
+          simRecommendation.textContent = 'Margen sólido: ideal para consolidar tu fondo de reserva OPUV y planificar crecimiento.';
+        } else {
+          simRecommendation.textContent = 'Margen moderado: revisa gastos variables para proteger la liquidez mensual.';
+        }
+      } else {
+        reservaMonto.textContent = formatCOP(0);
+        reinversionMonto.textContent = formatCOP(neto);
+        simRecommendation.textContent = 'Alerta de flujo: los gastos superan o igualan los ingresos; prioriza ajuste de costos.';
+      }
+    }
+
+    [ingresosRange, gastosRange, reservaRange].forEach(el => {
+      el.addEventListener('input', updateSimulator);
+    });
+
+    updateSimulator();
+
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const interes = document.getElementById('interes').value;
+      formStatus.textContent = `Gracias, ${nombre}. Registramos tu interés en "${interes}" para Nexus Finanzas Empresariales.`;
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
