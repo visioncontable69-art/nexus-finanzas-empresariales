@@ -1,45 +1,3 @@
-.mv-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    @media (max-width: 920px) {
-      .mv-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-<section id="mision-vision">
-      <div class="container">
-        <div class="section-header">
-          <span class="tag">Rumbo Institucional</span>
-          <h2>Misión y Visión</h2>
-          <p>El propósito que guía nuestro trabajo diario y la proyección a largo plazo de Nexus Finanzas Empresariales.</p>
-        </div>
-
-        <div class="mv-grid">
-          <article class="parchment-card">
-            <div>
-              <div class="card-icon">M</div>
-              <h3>Misión</h3>
-              <p>
-                Acompañar a emprendedores, estudiantes y empresas en el ordenamiento de sus finanzas, el fortalecimiento de su liquidez y la toma de decisiones estratégicas a través de consultoría práctica, formación aplicada en <strong>Nexus Academy</strong> y seguimiento digital con <strong>OPUV</strong>.
-              </p>
-            </div>
-          </article>
-
-          <article class="parchment-card">
-            <div>
-              <div class="card-icon">V</div>
-              <h3>Visión</h3>
-              <p>
-                Consolidarnos desde Cali como un referente confiable en educación y gestión financiera empresarial, conectando conocimiento riguroso, tecnología práctica y disciplina contable para construir organizaciones sostenibles en el tiempo.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -169,7 +127,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 24px;
       list-style: none;
     }
 
@@ -371,10 +329,15 @@
 
     .section-header p { color: var(--text-muted); }
 
-    .pillars-grid {
+    .pillars-grid,
+    .mv-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
+    }
+
+    .mv-grid {
+      grid-template-columns: repeat(2, 1fr);
     }
 
     .parchment-card {
@@ -400,6 +363,7 @@
       color: var(--gold-300);
       display: grid;
       place-items: center;
+      font-family: 'Cinzel', serif;
       font-weight: 700;
       font-size: 1.15rem;
       border: 1px solid var(--gold-500);
@@ -661,6 +625,7 @@
     @media (max-width: 920px) {
       .hero-grid,
       .pillars-grid,
+      .mv-grid,
       .sim-wrapper,
       .symbol-grid,
       .contact-grid {
@@ -709,6 +674,7 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#ecosistema">Ecosistema</a></li>
+        <li><a href="#mision-vision">Misión y Visión</a></li>
         <li><a href="#opuv">Simulador OPUV</a></li>
         <li><a href="#identidad">Identidad</a></li>
         <li><a href="#contacto">Cali / Contacto</a></li>
@@ -728,8 +694,8 @@
             Integramos práctica empresarial, formación aplicada en <strong>Nexus Academy</strong> y gestión digital con la plataforma <strong>OPUV</strong> para que emprendedores y empresas tomen decisiones financieras con claridad.
           </p>
           <div class="hero-actions">
-            <a href="#opuv" class="btn btn-gold">Probar Simulador OPUV</a>
-            <a href="#ecosistema" class="btn btn-outline">Explorar el Ecosistema</a>
+            <a href="#mision-vision" class="btn btn-gold">Misión y Visión</a>
+            <a href="#opuv" class="btn btn-outline">Probar Simulador OPUV</a>
           </div>
           <div class="hero-stats">
             <div class="stat-box">
@@ -808,6 +774,50 @@
               </ul>
             </div>
             <a href="#opuv" class="btn btn-gold">Ir al simulador</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mision-vision">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Rumbo Institucional</span>
+          <h2>Misión y Visión</h2>
+          <p>El propósito que guía nuestro trabajo diario y la proyección que impulsa a Nexus Finanzas Empresariales.</p>
+        </div>
+
+        <div class="mv-grid">
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">M</div>
+              <h3>Misión</h3>
+              <p>
+                Impulsar el orden financiero, la liquidez y la toma de decisiones estratégicas de emprendedores, profesionales y empresas mediante consultoría práctica, formación aplicada en <strong>Nexus Academy</strong> y seguimiento digital a través de <strong>OPUV</strong>.
+              </p>
+              <ul class="card-list">
+                <li>Traducir los números en decisiones claras y oportunas</li>
+                <li>Fortalecer la cultura de ahorro, control y planeación</li>
+                <li>Acompañar procesos reales con cercanía y rigor</li>
+              </ul>
+            </div>
+            <a href="#contacto" class="btn btn-outline" style="color: var(--navy-900); border-color: var(--navy-900);">Conocer cómo trabajamos</a>
+          </article>
+
+          <article class="parchment-card">
+            <div>
+              <div class="card-icon">V</div>
+              <h3>Visión</h3>
+              <p>
+                Consolidarnos desde Cali como un referente confiable en educación y gestión financiera empresarial, integrando criterio contable, herramientas digitales prácticas y formación continua para construir organizaciones sostenibles en el tiempo.
+              </p>
+              <ul class="card-list">
+                <li>Expandir el alcance de Nexus Academy y la plataforma OPUV</li>
+                <li>Promover empresas resilientes con reservas saludables</li>
+                <li>Conectar conocimiento aplicable con crecimiento real</li>
+              </ul>
+            </div>
+            <a href="#opuv" class="btn btn-gold">Explorar la herramienta OPUV</a>
           </article>
         </div>
       </div>
@@ -1027,7 +1037,7 @@
       margenPct.textContent = margen.toFixed(1) + '%';
 
       const clampedPct = Math.max(0, Math.min(100, margen));
-      ringChart.style.background = conic-gradient(var(--gold-500) 0% ${clampedPct}%, rgba(17, 25, 35, 0.22) ${clampedPct}% 100%);
+      ringChart.style.background = `conic-gradient(var(--gold-500) 0% ${clampedPct}%, rgba(17, 25, 35, 0.22) ${clampedPct}% 100%)`;
 
       if (neto > 0) {
         const reserva = neto * (reservaPct / 100);
@@ -1060,7 +1070,7 @@
       e.preventDefault();
       const nombre = document.getElementById('nombre').value.trim();
       const interes = document.getElementById('interes').value;
-      formStatus.textContent = Gracias, ${nombre}. Registramos tu interés en "${interes}" para Nexus Finanzas Empresariales.;
+      formStatus.textContent = `Gracias, ${nombre}. Registramos tu interés en "${interes}" para Nexus Finanzas Empresariales.`;
       contactForm.reset();
     });
   </script>
